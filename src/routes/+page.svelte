@@ -1,12 +1,14 @@
 <script lang="ts">
 	import rawBlocks from '$lib/doc.blocks.json';
 	import DocRenderer from '$lib/components/DocRenderer.svelte';
+	import TranscriptCard from '$lib/components/TranscriptCard.svelte';
 	import type { Block } from '$lib/components/DocRenderer.svelte';
 	const blocks = rawBlocks as Block[];
 </script>
 
 <!-- DO NOT EDIT (except to modify classes). This will become code imported from Google Doc. -->
 <div>
+	<TranscriptCard />
 	<DocRenderer {blocks} />
 </div>
 
